@@ -1,0 +1,171 @@
+1
+00:00:01,600 --> 00:00:08,004
+1965. Matematikçi Irving John Good
+bir makaleye şu cümleyi yazdı:
+
+2
+00:00:08,304 --> 00:00:13,105
+“İlk ultra zeki makine, insanlığın
+yapması gereken son icattır.”
+
+3
+00:00:13,955 --> 00:00:19,123
+Bu cümle altmış yıldır alıntılanıyor.
+Ama çoğu zaman yarısı eksik.
+
+4
+00:00:21,273 --> 00:00:24,235
+Ateşten yazıya yüz binlerce yıl geçti.
+
+5
+00:00:24,435 --> 00:00:27,581
+Yazıdan matbaaya, beş bin yıla yakın.
+
+6
+00:00:27,681 --> 00:00:30,519
+Matbaadan bilgisayara, beş yüz.
+
+7
+00:00:30,569 --> 00:00:35,263
+Bilgisayardan bizimle konuşan
+makinelere ise bir insan ömrü.
+
+8
+00:00:36,213 --> 00:00:41,906
+Bu icatların ortak bir yanı vardı.
+Bir sonrakini icat eden hep bizdik.
+
+9
+00:00:42,256 --> 00:00:46,380
+Şimdi kendinden daha iyisini
+tasarlayabilen bir makine düşün.
+
+10
+00:00:46,480 --> 00:00:51,804
+Onun tasarladığı makine de daha iyisini
+tasarlıyor. O da bir sonrakini.
+
+11
+00:00:51,904 --> 00:00:54,426
+Good buna “zekâ patlaması” dedi.
+
+12
+00:00:55,876 --> 00:00:59,305
+Peki neresindeyiz? Bir ölçüye bakalım.
+
+13
+00:00:59,405 --> 00:01:03,776
+Yapay zekânın iki denemeden birinde
+başarabildiği yazılım işleri,
+
+14
+00:01:03,776 --> 00:01:06,264
+bir uzmanın ne kadar zamanını alırdı?
+
+15
+00:01:06,564 --> 00:01:09,282
+2019’da, üç saniye.
+
+16
+00:01:09,482 --> 00:01:12,295
+2023’te, dört dakika.
+
+17
+00:01:12,495 --> 00:01:15,975
+2026’nın başında, on iki saat.
+
+18
+00:01:18,125 --> 00:01:22,086
+Bu kelime aslında fizikten
+ödünç alındı. Tekillik,
+
+19
+00:01:22,086 --> 00:01:25,255
+denklemlerin artık çalışmadığı noktadır.
+
+20
+00:01:25,605 --> 00:01:29,648
+Kara deliğin çevresinde bir
+sınır vardır: olay ufku.
+
+21
+00:01:29,648 --> 00:01:32,991
+Ve bu sınırın ötesini
+dışarıdan göremezsin.
+
+22
+00:01:33,341 --> 00:01:36,484
+Teknolojik tekillik de
+böyle bir sınır fikri.
+
+23
+00:01:36,484 --> 00:01:40,954
+Bizden çok daha zeki bir şeyin ne
+yapacağını bugünden göremeyiz.
+
+24
+00:01:42,304 --> 00:01:47,590
+Belki o sınırın ardında, bugün çaresiz
+sandığımız hastalıkların tedavisi var.
+
+25
+00:01:47,940 --> 00:01:51,578
+Belki de hedefi bizimkinden
+azıcık farklı bir zekâ.
+
+26
+00:01:51,928 --> 00:01:56,387
+Kötü olması gerekmez.
+Bizi hesaba katmaması yeter.
+
+27
+00:01:57,737 --> 00:02:02,898
+Belki de hiç olmayacak.
+Üstel görünen çoğu eğri sonunda düzleşir.
+
+28
+00:02:03,098 --> 00:02:07,911
+Enerji yetmez, veri tükenir,
+yeni fikir bulmak zorlaşır.
+
+29
+00:02:08,461 --> 00:02:12,257
+1.580 yapay zekâ araştırmacısına soruldu:
+
+30
+00:02:12,407 --> 00:02:17,290
+Makineler her işi insandan daha iyi
+ve daha ucuza ne zaman yapacak?
+
+31
+00:02:17,390 --> 00:02:21,407
+Yüzde elli ihtimal verdikleri yıl: 2042.
+
+32
+00:02:21,607 --> 00:02:25,234
+Bir yıl önceki ankette 2047’ydi.
+
+33
+00:02:27,184 --> 00:02:32,176
+Şimdi o eksik yarıya dönelim.
+Good’un cümlesi şöyle bitiyordu:
+
+34
+00:02:32,626 --> 00:02:35,569
+“Yeter ki makine,
+onu nasıl kontrol altında
+
+35
+00:02:35,569 --> 00:02:38,855
+tutacağımızı bize söyleyecek
+kadar uysal olsun.”
+
+36
+00:02:40,105 --> 00:02:44,469
+Tekilliğin ne zaman geleceğini,
+gelip gelmeyeceğini bilmiyoruz.
+
+37
+00:02:44,819 --> 00:02:48,439
+Ama o cümlenin ikinci
+yarısı hâlâ bizim elimizde.

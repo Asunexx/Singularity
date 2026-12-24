@@ -1,0 +1,11 @@
+# Yalniz kod ve belge yuklenir; video ve ses disarida kalir
+*
+!*/
+!.gitignore
+!*.py
+!*.sh
+!*.glsl
+!*.json
+!*.md
+!*.srt
+__pycache__/
